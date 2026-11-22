@@ -1409,10 +1409,10 @@
 		(uuid "6730708d-a86b-4e4e-a2ad-a3d0b430971c")
 	)
 	(junction
-		(at 160.02 64.77)
+		(at 104.14 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "70584e54-0210-42e8-a12c-4a9ae7923445")
+		(uuid "828163ba-158e-4048-882d-4ffa7c273a14")
 	)
 	(junction
 		(at 160.02 74.93)
@@ -1602,16 +1602,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 64.77) (xy 152.4 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ad9453a-c00a-4c2a-ab13-b6674056494c")
-	)
-	(wire
-		(pts
 			(xy 104.14 72.39) (xy 114.3 72.39)
 		)
 		(stroke
@@ -1699,16 +1689,6 @@
 			(type default)
 		)
 		(uuid "8cc29f88-cc95-4633-a323-780e485cc698")
-	)
-	(wire
-		(pts
-			(xy 152.4 54.61) (xy 185.42 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ddab4d7-e506-4bda-b483-87803af36fd2")
 	)
 	(wire
 		(pts
@@ -1802,6 +1782,26 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 72.39) (xy 104.14 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bed06b33-c087-408d-81f7-59985d8dd044")
+	)
+	(wire
+		(pts
+			(xy 99.06 132.08) (xy 99.06 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1467a81-4903-40f0-8092-e19c636f3062")
+	)
+	(wire
+		(pts
 			(xy 160.02 80.01) (xy 170.18 80.01)
 		)
 		(stroke
@@ -1812,13 +1812,13 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 64.77) (xy 152.4 64.77)
+			(xy 160.02 132.08) (xy 99.06 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d0d0b89e-9b7f-4545-a690-af231cb9c112")
+		(uuid "d1c01ccd-b4c8-45f8-81be-f6bdbbf3463b")
 	)
 	(wire
 		(pts
@@ -1862,6 +1862,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 125.73) (xy 160.02 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de349fb9-ef06-4709-a724-74b309a0a18f")
+	)
+	(wire
+		(pts
 			(xy 160.02 69.85) (xy 170.18 69.85)
 		)
 		(stroke
@@ -1872,16 +1882,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 125.73) (xy 160.02 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e18e6718-538d-4a23-a49e-782d331dcd23")
-	)
-	(wire
-		(pts
 			(xy 139.7 114.3) (xy 114.3 114.3)
 		)
 		(stroke
@@ -1889,16 +1889,6 @@
 			(type default)
 		)
 		(uuid "e3c1cd9f-3ddb-4d3b-acc2-20cee25fd535")
-	)
-	(wire
-		(pts
-			(xy 185.42 54.61) (xy 185.42 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5908d6a-4d3f-4b3d-b4bd-ec61e6163a21")
 	)
 	(wire
 		(pts
